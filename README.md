@@ -40,6 +40,7 @@ Projeto desenvolvido como parte das atividades da disciplina de Programação We
 3. **Acessar a aplicação:**
    - Página Inicial: http://localhost:8000/
    - Nova Mensagem: http://localhost:8000/nova/
+   - Editar / Remover Mensagem: pelos links em cada mensagem da página inicial (`/mensagens/<id>/editar/` e `/mensagens/<id>/remover/`)
    - Página Sobre: http://localhost:8000/sobre/
    - Painel Administrativo: http://localhost:8000/admin/
 
@@ -115,3 +116,29 @@ Projeto desenvolvido como parte das atividades da disciplina de Programação We
 **Após publicar**, o site volta para a página inicial com o aviso de sucesso e a nova mensagem no topo da lista:
 
 ![Mensagem publicada com sucesso](images/roteiro5-imagempublicada.png)
+
+### Roteiro 6: editar e remover mensagens (ciclo CRUD completo)
+
+**Página inicial** com os links "editar" e "remover" em cada mensagem:
+
+![Links de editar e remover](images/roteiro6-editremovemsg.png)
+
+**Formulário de edição** em `/mensagens/<id>/editar/`, já preenchido com os dados atuais, inclusive as tags:
+
+![Formulário de edição preenchido](images/roteiro6-edicao.png)
+
+**Após salvar a edição**, o site volta para a página inicial com o aviso de sucesso e a mensagem alterada:
+
+![Mensagem atualizada com sucesso](images/roteiro6-msgedicao.png)
+
+**Página de confirmação** antes de remover:
+
+![Confirmação de remoção](images/roteiro6-confirmremove.png)
+
+**Após confirmar a remoção**, o aviso aparece e a mensagem some da lista:
+
+![Mensagem removida](images/roteiro6-msgremoved.png)
+
+**Página 404** ao tentar editar uma mensagem que não existe (`/mensagens/9999/editar/`):
+
+![Página 404 para mensagem inexistente](images/roteiro6-404.png)
