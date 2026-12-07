@@ -27,23 +27,76 @@ Projeto desenvolvido como parte das atividades da disciplina de Programação We
 ## Como Executar o Projeto
 
 1. **Clonar o repositório:**
-   ```bash 
-   git clone [https://github.com/guzsouza/demo-django.git](https://github.com/guzsouza/demo-django.git)
+   ```bash
+   git clone https://github.com/guzsouza/demo-django.git
    cd demo-django
-   ``` 
+   ```
 
-2. **Subir os containers Docker**
-    ```bash 
-        docker compose up --build
-    ```
+2. **Subir os containers Docker:**
+   ```bash
+   docker compose up --build
+   ```
 
 3. **Acessar a aplicação:**
-    Página Inicial: http://localhost:8000/
-    Página Sobre: http://localhost:8000/sobre/
-    Painel Administrativo: http://localhost:8000/admin/
+   - Página Inicial: http://localhost:8000/
+   - Página Sobre: http://localhost:8000/sobre/
+   - Painel Administrativo: http://localhost:8000/admin/
 
 4. **Criar um superusuário no Django (Admin):**
-    ```bash 
-        docker compose exec web python manage.py createsuperuser
-    ```
-    
+   ```bash
+   docker compose exec web python manage.py createsuperuser
+   ```
+
+---
+
+## Capturas de Tela
+
+### Roteiros 1 e 2: página inicial, página Sobre e painel admin
+
+**Página inicial** listando as mensagens do banco, com o autor de cada uma:
+
+![Página inicial](images/home.png)
+
+**Página Sobre** (`/sobre/`):
+
+![Página Sobre](images/sobre.png)
+
+**Painel administrativo:**
+
+![Painel administrativo](images/admin-home.png)
+
+**Cadastro de mensagem pelo admin:**
+
+![Adicionar mensagem no admin](images/admin-message.png)
+
+**Lista de mensagens no admin:**
+
+![Lista de mensagens no admin](images/admin-messages.png)
+
+### Roteiro 3: categorias (relacionamento um-para-muitos)
+
+**Painel admin** com o novo model Categorias:
+
+![Admin com Categorias](images/categories.png)
+
+**Cadastro de mensagem** com a escolha da categoria:
+
+![Escolha da categoria no cadastro de mensagem](images/msg-categories.png)
+
+**Página inicial** exibindo o selo da categoria na mensagem:
+
+![Mensagem com categoria na página inicial](images/tagged-msg.png)
+
+### Roteiro 4: tags (relacionamento muitos-para-muitos)
+
+**Cadastro de tag** pelo admin:
+
+![Adicionar tag no admin](images/roteiro4-pagetags.png)
+
+**Cadastro de mensagem** com a seleção de tags em dois painéis (disponíveis / escolhidas):
+
+![Seleção de tags no cadastro de mensagem](images/roteiro4-tagmensagespg.png)
+
+**Página inicial** exibindo as tags de cada mensagem:
+
+![Mensagens com tags na página inicial](images/roteiro4-msgtag.png)
